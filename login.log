@@ -1,0 +1,7 @@
+Hello from Supabase! Press Enter to open browser and login automatically.
+Here is your login link in case browser did not open https://supabase.com/dashboard/cli/login?session_id=36b54fcc-5e01-41a0-b8d1-191a217a80ee&token_name=cli_PAVAN\pavan@PAVAN_1766746335&public_key=04634fbfa9050945a946a6f90d214ed40f8520d356a8502427b047aa78a267ce80d9be6d42e497c9be457d220e275976347d8a2eb003e51949f581db3399541421
+
+Enter your verification code: Error status 400: {"message":"device_code: Invalid, device_code: String must contain exactly 8 character(s)"}
+Retry (1/2): Enter your verification code: Error status 400: {"message":"device_code: Invalid, device_code: String must contain exactly 8 character(s)"}
+Retry (2/2): Enter your verification code: Error status 400: {"message":"device_code: Invalid, device_code: String must contain exactly 8 character(s)"}
+Try rerunning the command with --debug to troubleshoot the error.

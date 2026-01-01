@@ -1,0 +1,60 @@
+Initialising login role...
+Connecting to remote database...
+Do you want to push these migrations to the remote database?
+ ΓÇó 20251108181745_0056b8c0-186c-46cf-a097-2ba6a32a3c38.sql
+ ΓÇó 20251109050840_da6ea3b3-47f9-491f-bf73-9cac3f1c53b5.sql
+ ΓÇó 20251109051319_bf725ff5-ed46-48b8-bc32-7197f3d40724.sql
+ ΓÇó 20251110053206_224c5084-386f-4563-9fb9-f6a9b220c4f0.sql
+ ΓÇó 20251110053542_a289e274-c6b3-4091-b875-95cf5897bc8c.sql
+ ΓÇó 20251123111306_7196924d-5bbd-4a11-8818-44ef6025aae1.sql
+ ΓÇó 20251123112711_ae128974-85d1-4957-851d-3c04d1544220.sql
+ ΓÇó 20251123112940_5538b155-b69b-4a86-a194-2d688d8daa11.sql
+ ΓÇó 20251123113243_31f187e9-09af-4871-a843-0c007930d3e8.sql
+ ΓÇó 20251123113415_93a1f403-3421-4788-bfdc-faa0688f39fe.sql
+ ΓÇó 20251123113938_a30f7a8d-844f-41bd-b26a-3d849d520932.sql
+ ΓÇó 20251123114817_50e44b69-b718-4df3-bcf8-732c11e11533.sql
+ ΓÇó 20251123124621_6a0ab67d-effc-47e3-9316-e66756a4de3f.sql
+ ΓÇó 20251123125608_170b6045-c694-4f60-ac75-81d06eab465d.sql
+ ΓÇó 20251123130741_a63f7f4a-eb50-4e68-80f3-510b11ea50ba.sql
+ ΓÇó 20251123131550_d96a0d21-9ce1-4a4d-aee8-efc226f92a2f.sql
+ ΓÇó 20251123132506_52be07b5-bbfa-47fc-9d28-1c82a7b5ce85.sql
+ ΓÇó 20251123133006_65923256-f6ca-461e-a4b6-3acc20848034.sql
+ ΓÇó 20251123134423_2f0f5ce7-a549-41b8-b87f-81f5e10a3587.sql
+ ΓÇó 20251123134851_6319b3d8-5e2f-4169-9b89-f5b26ab43542.sql
+ ΓÇó 20251123135258_1f5fc885-f973-4486-94f3-303bf0e94a66.sql
+ ΓÇó 20251123140336_759eb0ff-c646-4459-bf2d-29337a76cbfd.sql
+ ΓÇó 20251123143217_7b81eae6-d5bc-46b7-826b-d801a4ca84ae.sql
+ ΓÇó 20251201051239_5dd09fe7-c0c8-48fa-98e0-9597074efed0.sql
+ ΓÇó 20251201055034_e3d6fe62-1dfb-4a20-9c2d-b9837c728a8d.sql
+ ΓÇó 20251201060336_39b03d51-fce6-48d2-bdab-30d043967005.sql
+ ΓÇó 20251201060832_2bd2baec-56e7-44a6-a744-eb7b871f3f5e.sql
+ ΓÇó 20251201065323_b748df8e-6551-463e-a756-238b5db4e3b5.sql
+ ΓÇó 20251201070837_7cdc5815-b072-419e-99b9-e2791e5a3a09.sql
+ ΓÇó 20251202125811_935e6e84-95b8-4a84-9555-e2cf9bb0f296.sql
+ ΓÇó 20251203111151_be2c3ced-b964-486c-baff-09cc4e30bf2b.sql
+ ΓÇó 20251207081108_30008821-8617-4c65-8d1e-f9d6c698ff62.sql
+ ΓÇó 20251210120000_add_bank_name_to_transactions.sql
+ ΓÇó 20251210120001_create_referrals_table.sql
+ ΓÇó 20251210120002_create_store_tables.sql
+ ΓÇó 20251212063353_83dc3649-f432-480c-b3d9-cefa8a4378cd.sql
+ ΓÇó 20251213114626_95eaabc9-3738-4cf2-a0f8-f9d7a2dd9466.sql
+ ΓÇó 20251214065333_840dd98d-0e94-451b-b899-9f7cd98dc76c.sql
+ ΓÇó 20251214071238_24093379-91d8-44a9-b058-333c9107dc2e.sql
+ ΓÇó 20251214110708_abed84ca-3ea9-4d9e-a56a-b4c222dd4011.sql
+ ΓÇó 20251214233602_add_winners_info.sql
+ ΓÇó 20251219125516_create_notifications_table.sql
+ ΓÇó 20251221_auto_update_tournament_status.sql
+ ΓÇó 20251221_fix_notification_rls.sql
+ ΓÇó 20251223_allow_multiple_saved_teams.sql
+
+ [Y/n] Applying migration 20251108181745_0056b8c0-186c-46cf-a097-2ba6a32a3c38.sql...
+ERROR: relation "user_roles" already exists (SQLSTATE 42P07)        
+At statement: 7                                                     
+-- Create user_roles table for admin access                         
+CREATE TABLE public.user_roles (                                    
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),                    
+  user_id UUID REFERENCES auth.users(id) ON DELETE CASCADE NOT NULL,
+  role app_role NOT NULL,                                           
+  UNIQUE(user_id, role)                                             
+)                                                                   
+Try rerunning the command with --debug to troubleshoot the error.

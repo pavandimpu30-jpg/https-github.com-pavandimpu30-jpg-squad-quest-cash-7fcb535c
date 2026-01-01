@@ -1,0 +1,6 @@
+Here is your login link, open it in the browser https://supabase.com/dashboard/cli/login?session_id=63b3d93e-77cf-41fb-8be5-f0aa61ecefd1&token_name=cli_PAVAN\pavan@PAVAN_1766484590&public_key=042a3810bd188bb7ae236e4325cec236d9ce50f9e251bd387ee48330ad9fe47f493c393689639e743b4159b3fd64c40438c4f97bcdb7c7d6e9ddabe3db24ba603c
+
+Token cli_PAVAN\pavan@PAVAN_1766484590 created successfully.
+
+You are now logged in. Happy coding!
+Enter your verification code: 
